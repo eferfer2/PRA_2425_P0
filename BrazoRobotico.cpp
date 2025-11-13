@@ -3,7 +3,7 @@
 using std::cout;
 using std::endl;
 
-BrazoRobotico::BrazoRobotico(double x, double y, double z,){
+BrazoRobotico::BrazoRobotico(double x, double y, double z){
  	this->x=x;
 	this->y=y;
 	this->z=z;
@@ -37,11 +37,11 @@ void BrazoRobotico::coger(){
 }
 
 void BrazoRobotico::soltar(){
-	if(sujetando!){
+	if(!sujetando){
 		cout<<"Aun no he cogido un objeto"<<endl;
 	}
 	else{
-		sujentado=false;
+		sujetando=false;
 		cout<<"objeto soltado"<<endl;
 	}
 }

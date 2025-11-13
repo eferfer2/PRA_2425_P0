@@ -22,7 +22,7 @@ class BrazoRobotico{
 	void mover(double x, double y, double z);
 
 
-}
+};
 
 
 

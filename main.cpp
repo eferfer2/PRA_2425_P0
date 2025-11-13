@@ -1,12 +1,12 @@
 #include <iostream>
 #include "BrazoRobotico.h"
-using namespace::std
+using namespace::std;
 int main(){
     BrazoRobotico brazo(0,0,0);
 
     //Mover a un sitio
     brazo.mover(1.5,2.0,3.25);
-    cout<<"moviendo a: "<< brazo.getX()<<", "<<brazo.getY<<", "<<brazo.getZ()<<endl;
+    cout<<"moviendo a: "<< brazo.getX()<<", "<<brazo.getY()<<", "<<brazo.getZ()<<endl;
 
     //intento de soltar
     brazo.soltar();
@@ -28,6 +28,6 @@ int main(){
               << (brazo.getSujetando() ? "Sujetando" : "No sujetando")
               << endl;
 
-    return 0
+    return 0;
 
 }
